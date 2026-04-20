@@ -1,0 +1,7 @@
+torch
+numpy
+opencv-python
+mediapipe
+streamlit
+scikit-learn
+pyttsx3
